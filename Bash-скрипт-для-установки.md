@@ -1,14 +1,14 @@
-Bash скрипт для установки приложения на сервере через [Composer](https://getcomposer.org/).
+Bash скрипт для установки приложения на сервере.
 
 Создать файл "shk4-install.sh" с таким содержимым:
 ~~~
 #!/bin/bash
 
 DIR=$(pwd)
-DOWNLOAD_PATH=https://github.com/andchir/shopkeeper4/archive/
-DOWNLOAD_FILENAME=v1.0beta1.tar.gz
-OWNER_GROUP=www-data
+DOWNLOAD_PATH=http://modx-shopkeeper.ru/assets/files/shk4/
+DOWNLOAD_FILENAME=shk4-latest.zip
 OWNER_USER=www-data
+OWNER_GROUP=www-data
 
 echo ""
 echo -e "\e[94m\e[1m=== SHOPKEEPER 4 INSTALLER ===\e[0m"
@@ -33,12 +33,10 @@ if [ "$key" = '' ]; then
         exit 1
     fi
     
-    mkdir $DIR/package
-    
     echo -e "\e[2m...Unpacking the archive into the current directory...\e[0m"
     echo ""
     
-    tar -C $DIR -zxvf $DOWNLOAD_FILENAME --strip-components 1 >> $DIR/shk4-install.log 2>> $DIR/shk4-install.log
+    unzip $DOWNLOAD_FILENAME >> $DIR/shk4-install.log 2>> $DIR/shk4-install.log
     if [ $? == 0 ]
     then
         echo -e "\e[32mUnpacked successfully.\e[0m"
@@ -49,17 +47,11 @@ if [ "$key" = '' ]; then
         exit 1
     fi
     
-    touch $DIR/app/config/settings.yml
-    
     sudo chown -R $OWNER_USER:$OWNER_GROUP $DIR
     sudo chmod -R 775 $DIR
     
-    echo -e "\e[2m...Running \"composer install\" for dependencies installation...\e[0m"
+    echo -e "\e[32mNow you can open your site in the browser and continue with the installation.\e[0"
     echo ""
-    
-    sleep 2s
-    
-    composer install
 
 else
     echo ""
