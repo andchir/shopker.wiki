@@ -6,7 +6,7 @@ Create the file "shk4-install.sh" with the following content:
 
 DIR=$(pwd)
 DOWNLOAD_PATH=https://github.com/andchir/shopkeeper4/archive/
-DOWNLOAD_FILENAME=v1.0beta1.tar.gz
+DOWNLOAD_FILENAME=v1.0beta12.tar.gz
 OWNER_GROUP=www-data
 OWNER_USER=www-data
 
@@ -28,7 +28,8 @@ if [ "$key" = '' ]; then
         echo -e "\e[32mDownloaded Successfully.\e[0m"
         echo ""
     else
-        echo -e "\e[1;31mERROR: Unable to download archive file\e[0m"
+        echo -e "\e[31mERROR: Unable to download archive file\e[0m"
+        echo ""
         exit 1
     fi
     
@@ -43,7 +44,8 @@ if [ "$key" = '' ]; then
         echo -e "\e[32mUnpacked successfully.\e[0m"
         echo ""
     else
-        echo -e "\e[1;31mERROR: Unable to unpack the archive file.\e[0m"
+        echo -e "\e[31mERROR: Unable to unpack the archive file.\e[0m"
+        echo ""
         exit 1
     fi
     
@@ -61,9 +63,10 @@ if [ "$key" = '' ]; then
 
 else
     echo ""
-    echo -e "\e[1;31mCANCELED"
+    echo -e "\e[31mCANCELED"
     echo ""
 fi
+
 ~~~
 
 Upload the file to the server in the folder where you want to install the application.
