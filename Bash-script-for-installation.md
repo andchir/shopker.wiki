@@ -6,7 +6,7 @@ Create the file "shk4-install.sh" with the following content:
 
 DIR=$(pwd)
 DOWNLOAD_PATH=https://github.com/andchir/shopkeeper4/archive/
-DOWNLOAD_FILENAME=v1.0beta12.tar.gz
+DOWNLOAD_FILENAME=v1.0beta1.tar.gz
 OWNER_GROUP=www-data
 OWNER_USER=www-data
 
