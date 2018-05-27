@@ -1,3 +1,2 @@
-[Русский](https://github.com/andchir/shopkeeper4/wiki/Русский)
-
-[English](https://github.com/andchir/shopkeeper4/wiki/English)
+- [Русский](https://github.com/andchir/shopkeeper4/wiki/Русский)
+- [English](https://github.com/andchir/shopkeeper4/wiki/English)
