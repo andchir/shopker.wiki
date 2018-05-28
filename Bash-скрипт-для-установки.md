@@ -48,7 +48,7 @@ if [ "$key" = '' ]; then
     fi
     
     sudo chown -R $OWNER_USER:$OWNER_GROUP $DIR
-    sudo chmod -R 775 $DIR
+    sudo chmod -R 755 $DIR
     
     echo -e "\e[32mNow you can open your site in the browser and continue with the installation.\e[0"
     echo ""
