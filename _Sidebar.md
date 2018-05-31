@@ -1,6 +1,6 @@
 * [Русский](https://github.com/andchir/shopkeeper4/wiki/Русский)
     - [Bash скрипт для установки](https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки)
-    - [Настройка веб сервера](https://github.com/andchir/shopkeeper4/wiki/Настройка-веб-сервера)
+    - [Настройка веб-сервера](https://github.com/andchir/shopkeeper4/wiki/Настройка-веб-сервера)
     - [Меню](https://github.com/andchir/shopkeeper4/wiki/Меню)
     - [Изменение размеров изображений](https://github.com/andchir/shopkeeper4/wiki/Изменение-размеров-изображений)
 * [English](https://github.com/andchir/shopkeeper4/wiki/English)
