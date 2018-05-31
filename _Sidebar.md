@@ -2,6 +2,7 @@
     - [Bash скрипт для установки](https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки)
     - [Настройка Nginx](https://github.com/andchir/shopkeeper4/wiki/Настройка-Nginx)
     - [Меню](https://github.com/andchir/shopkeeper4/wiki/Меню)
+    - [Изменение размеров изображений](https://github.com/andchir/shopkeeper4/wiki/Изменение-размеров-изображений)
 * [English](https://github.com/andchir/shopkeeper4/wiki/English)
     - [Bash script for installation](https://github.com/andchir/shopkeeper4/wiki/Bash-script-for-installation)
     - [Nginx configuration](https://github.com/andchir/shopkeeper4/wiki/Nginx-configuration)
