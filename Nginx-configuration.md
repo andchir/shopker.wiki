@@ -48,11 +48,6 @@ server {
     location ~ /\. {
 	    deny all;
     }
-    
-    location ~* \.(js|css|png|jpg|jpeg|gif|ico)$ {
-        expires max;
-        log_not_found off;
-    }
 
     error_log /var/log/nginx/shopkeeper4_error.log;
     access_log /var/log/nginx/shopkeeper4_access.log;
