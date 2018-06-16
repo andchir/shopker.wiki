@@ -22,7 +22,7 @@ if [ "$key" = '' ]; then
     echo ""
     
     if wget $DOWNLOAD_PATH$DOWNLOAD_FILENAME >> "$DIR"/shk4-install.log 2>> "$DIR"/shk4-install.log; then
-        echo -e "\\e[32mDownloaded Successfully.\\e[0m"
+        echo -e "\\e[32mDownloaded Successfully!\\e[0m"
         echo ""
     else
         echo -e "\\e[31mERROR: Unable to download archive file\\e[0m"
@@ -34,7 +34,7 @@ if [ "$key" = '' ]; then
     echo ""
     
     if unzip $DOWNLOAD_FILENAME >> "$DIR"/shk4-install.log 2>> "$DIR"/shk4-install.log; then
-        echo -e "\\e[32mUnpacked successfully.\\e[0m"
+        echo -e "\\e[32mUnpacked successfully!\\e[0m"
         echo ""
     else
         echo -e "\\e[31mERROR: Unable to unpack the archive file.\\e[0m"
