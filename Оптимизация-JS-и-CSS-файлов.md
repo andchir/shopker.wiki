@@ -2,19 +2,30 @@
 
 Пример использования для CSS:
 ~~~
-{% block stylesheets -%}
-    {% stylesheets
-        'shk-app/node_modules/bootstrap/dist/css/bootstrap.min.css'
-        'shk-app/node_modules/nouislider/distribute/nouislider.min.css'
-        'shk-app/css/icomoon/style.css'
-        'shk-app/css/styles.css'
-        filter='minifycsscompressor'
-        output='css/app.min.css'%}{% endstylesheets %}
-    <link href="{{ asset('css/app.min.css') }}" rel="stylesheet">
-{% endblock %}
+{% stylesheets
+    'shk-app/node_modules/bootstrap/dist/css/bootstrap.min.css'
+    'shk-app/node_modules/nouislider/distribute/nouislider.min.css'
+    'shk-app/css/icomoon/style.css'
+    'shk-app/css/styles.css'
+    filter='minifycsscompressor'
+    output='css/app.min.css'%}{% endstylesheets %}
+<link href="{{ asset('css/app.min.css') }}" rel="stylesheet">
 ~~~
 Здесь используется фильтр "minifycsscompressor". CSS объединяется, сжимается и сохраняется в один файл, путь к которому указывается в параметре "output".
 
+Пример использования для JS:
+~~~
+{% javascripts
+    'shk-app/node_modules/jquery/dist/jquery.min.js'
+    'shk-app/node_modules/popper.js/dist/umd/popper.min.js'
+    'shk-app/node_modules/bootstrap/dist/js/bootstrap.min.js'
+    'shk-app/node_modules/wnumb/wNumb.js'
+    'shk-app/node_modules/nouislider/distribute/nouislider.min.js'
+    'shk-app/js/shopkeeper.js'
+    filter='jsmin'
+    output='js/app.min.js' %}{% endjavascripts %}
+<script src="{{ asset('js/app.min.js') }}"></script>
+~~~
 
 
 Дополнительные материалы
