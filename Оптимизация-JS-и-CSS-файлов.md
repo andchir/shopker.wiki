@@ -8,8 +8,10 @@
     'shk-app/css/icomoon/style.css'
     'shk-app/css/styles.css'
     filter='minifycsscompressor'
-    output='css/app.min.css'%}{% endstylesheets %}
-<link href="{{ asset('css/app.min.css') }}" rel="stylesheet">
+    output='css/app.min.css'
+%}
+    <link href="{{ asset_url }}" rel="stylesheet">
+{% endstylesheets %}
 ~~~
 Здесь используется фильтр "minifycsscompressor". CSS объединяется, сжимается и сохраняется в один файл, путь к которому указывается в параметре "output".
 
@@ -23,8 +25,10 @@
     'shk-app/node_modules/nouislider/distribute/nouislider.min.js'
     'shk-app/js/shopkeeper.js'
     filter='jsmin'
-    output='js/app.min.js' %}{% endjavascripts %}
-<script src="{{ asset('js/app.min.js') }}"></script>
+    output='js/app.min.js'
+%}
+    <script src="{{ asset_url }}"></script>
+{% endjavascripts %}
 ~~~
 
 Для сохранения/обновления оптимизированных файлов нужно использовать команду:
