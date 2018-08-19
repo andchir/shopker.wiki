@@ -32,6 +32,11 @@
 php bin/console assetic:dump --env=prod --no-debug
 ~~~
 
+Автоматическое обновление JS/CSS при изменении:
+~~~
+php bin/console assetic:watch
+~~~
+
 Дополнительные материалы
 ------------------------
 - [How to Use Assetic for Asset Management](https://symfony.com/doc/3.3/frontend/assetic/asset_management.html)
