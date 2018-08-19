@@ -41,6 +41,8 @@ php bin/console assetic:dump --env=prod --no-debug
 php bin/console assetic:watch
 ~~~
 
+В режиме разработки (environment=dev) каждый файл сохраняется отдельно, поэтому разработчик имеет возможность отладки.
+
 Дополнительные материалы
 ------------------------
 - [How to Use Assetic for Asset Management](https://symfony.com/doc/3.3/frontend/assetic/asset_management.html)
