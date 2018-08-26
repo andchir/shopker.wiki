@@ -42,6 +42,18 @@ module.exports = Encore.getWebpackConfig();
 
 Используемые JavaScript библиотеки импортируются в файле ``/web/js/app.js``.
 
+Таким образом все необходимые компоненты JS и CSS собираются в два файла ``/web/bundles/app_build/app_styles.css`` и ``/web/bundles/app_build/app.js``.
+В шаблоне страницы они вставляются так:
+~~~
+{% block stylesheets -%}
+    <link href="{{ asset('bundles/app_build/app_styles.css') }}" rel="stylesheet">
+{% endblock %}
+
+{% block javascripts %}
+    <script src="{{ asset('bundles/app_build/app.js') }}"></script>
+{% endblock %}
+~~~
+
 Дополнительные материалы
 ------------------------
 - [Документация Symfony Webpack Encore](http://symfony.com/doc/3.4/frontend.html)
