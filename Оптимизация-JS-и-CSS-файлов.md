@@ -5,8 +5,42 @@
 ~~~
 npm install
 ~~~
-В папку ``/web/node_modules/`` будут загружены все пакеты из списка в файле ``/web/package.json``.
+В папку ``/web/node_modules/`` будут загружены все пакеты из списка файла ``/web/package.json``.
 
+Для сборки JS и CSS файлов нужно вызвать команду:
+~~~
+npm run build:prod
+~~~
+В режиме разработки можно использовать команду:
+~~~
+npm run build:dev
+~~~
+В этом случае файлы в папке ``/web/bundles/app_build/`` будут автоматически обновляться при изменении исходных файлов.
+
+Для сборки используется конфигурационный файл ``/web/webpack.config.js``.
+Содержание по умолчанию:
+~~~
+var Encore = require('@symfony/webpack-encore');
+
+Encore
+    .setOutputPath('bundles/app_build/')
+    .setPublicPath('/bundles/app_build/')
+    .setManifestKeyPrefix('app_build')
+    .addEntry('app', './js/app.js')
+    .addStyleEntry('app_styles', [
+        './node_modules/bootstrap/dist/css/bootstrap.min.css',
+        './node_modules/nouislider/distribute/nouislider.min.css',
+        './css/icomoon/style.css',
+        './css/app.css'
+    ])
+    .cleanupOutputBeforeBuild()
+    .autoProvidejQuery()
+    .enableSourceMaps(!Encore.isProduction());
+
+module.exports = Encore.getWebpackConfig();
+~~~
+
+Используемые JavaScript библиотеки импортируются в файл ``/web/js/app.js``.
 
 Дополнительные материалы
 ------------------------
