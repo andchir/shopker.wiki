@@ -40,7 +40,7 @@ Encore
 module.exports = Encore.getWebpackConfig();
 ~~~
 
-Используемые JavaScript библиотеки импортируются в файл ``/web/js/app.js``.
+Используемые JavaScript библиотеки импортируются в файле ``/web/js/app.js``.
 
 Дополнительные материалы
 ------------------------
