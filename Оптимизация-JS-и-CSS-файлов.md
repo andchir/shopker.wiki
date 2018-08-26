@@ -42,7 +42,10 @@ module.exports = Encore.getWebpackConfig();
 
 Используемые JavaScript библиотеки импортируются в файле ``/web/js/app.js``.
 
-Таким образом все необходимые компоненты JS и CSS собираются в два файла:
+Таким образом все необходимые компоненты JS и CSS собираются в два файла: ``/web/bundles/app_build/app.js`` и ``/web/bundles/app_build/app_styles.css``.
+
+В шаблон страницы они вставляются с помощью такого кода:
+~~~
 {% block stylesheets -%}
     <link href="{{ asset('bundles/app_build/app_styles.css') }}" rel="stylesheet">
 {% endblock %}
@@ -52,7 +55,29 @@ module.exports = Encore.getWebpackConfig();
 {% endblock %}
 ~~~
 
+Если вы не хотите использовать *Webpack Encore*, то в шаблоне вашего сайта все необходимые компоненты, которые используются в стандартном шаблоне, можно подключить так:
+
+~~~
+{% block stylesheets -%}
+    <link href="{{ asset('node_modules/bootstrap/dist/css/bootstrap.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('node_modules/nouislider/distribute/nouislider.min.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/icomoon/style.css') }}" rel="stylesheet">
+    <link href="{{ asset('css/app.css') }}" rel="stylesheet">
+{% endblock %}
+
+{% block javascripts %}
+    <script src="{{ asset('node_modules/jquery/dist/jquery.min.js') }}"></script>
+    <script src="{{ asset('node_modules/popper.js/dist/umd/popper.min.js') }}"></script>
+    <script src="{{ asset('node_modules/bootstrap/dist/js/bootstrap.min.js') }}"></script>
+    <script src="{{ asset('node_modules/wnumb/wNumb.js') }}"></script>
+    <script src="{{ asset('node_modules/nouislider/distribute/nouislider.min.js') }}"></script>
+    <script src="{{ asset('js/shopkeeper.js') }}"></script>
+    <script>
+        var shk = new Shopkeeper();
+    </script>
+{% endblock %}
+~~~
+
 Дополнительные материалы
 ------------------------
 - [Документация Symfony Webpack Encore](http://symfony.com/doc/3.4/frontend.html)
-
