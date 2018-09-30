@@ -1,4 +1,5 @@
 * [Русский](https://github.com/andchir/shopkeeper4/wiki/Русский)
+    - [Описание](https://github.com/andchir/shopkeeper4/wiki/Описание)
     - [Установка](https://github.com/andchir/shopkeeper4/wiki/Установка)
     - [Bash скрипт для установки](https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки)
     - [Настройка веб-сервера](https://github.com/andchir/shopkeeper4/wiki/Настройка-веб-сервера)
@@ -8,6 +9,7 @@
     - [Меню](https://github.com/andchir/shopkeeper4/wiki/Меню)
     - [Формы](https://github.com/andchir/shopkeeper4/wiki/Формы)
     - [Поиск](https://github.com/andchir/shopkeeper4/wiki/Поиск)
+    - [Мультивалютность](https://github.com/andchir/shopkeeper4/wiki/Мультивалютность)
     - [Изменение размеров изображений](https://github.com/andchir/shopkeeper4/wiki/Изменение-размеров-изображений)
     - [Разработчикам](https://github.com/andchir/shopkeeper4/wiki/Разработчикам)
 * [English](https://github.com/andchir/shopkeeper4/wiki/English)
