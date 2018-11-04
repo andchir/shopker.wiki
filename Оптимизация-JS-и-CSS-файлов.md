@@ -81,4 +81,4 @@ module.exports = Encore.getWebpackConfig();
 
 Дополнительные материалы
 ------------------------
-- [Документация Symfony Webpack Encore](http://symfony.com/doc/3.4/frontend.html)
+- [Документация Symfony Webpack Encore](https://symfony.com/doc/current/frontend.html)
