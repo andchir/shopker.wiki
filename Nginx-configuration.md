@@ -5,23 +5,15 @@ server {
     listen 80;
 
     server_name shopkeeper4;
-    root /var/www/shopkeeper4/web;
+    root /var/www/shopkeeper4/public;
 
     client_max_body_size 200m;
 
     location / {
-        try_files $uri /app.php$is_args$args;
+        try_files $uri /index.php$is_args$args;
     }
-    #DEV
-    #location ~ ^/(app_dev|config)\.php(/|$) {
-    #    fastcgi_pass unix:/run/php/php7.0-fpm.sock;
-    #    fastcgi_split_path_info ^(.+\.php)(/.*)$;
-    #    include fastcgi_params;
-    #    fastcgi_param SCRIPT_FILENAME $realpath_root$fastcgi_script_name;
-    #    fastcgi_param DOCUMENT_ROOT $realpath_root;
-    #}
-    # PROD
-    location ~ ^/app\.php(/|$) {
+
+    location ~ ^/(index|check)\.php(/|$) {
         fastcgi_pass unix:/run/php/php7.0-fpm.sock;
         fastcgi_split_path_info ^(.+\.php)(/.*)$;
         include fastcgi_params;
