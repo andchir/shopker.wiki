@@ -7,8 +7,6 @@ server {
     server_name shopkeeper4;
     root /var/www/shopkeeper4/public;
 
-    client_max_body_size 200m;
-
     location / {
         try_files $uri /index.php$is_args$args;
     }
@@ -23,22 +21,22 @@ server {
     }
     
     location ~ \.php$ {
-      return 404;
+        return 404;
     }
     
     location = /favicon.ico {
-	    log_not_found off;
-	    access_log off;
+	log_not_found off;
+	access_log off;
     }
 
     location = /robots.txt {
-	    allow all;
-	    log_not_found off;
-	    access_log off;
+	allow all;
+	log_not_found off;
+	access_log off;
     }
 
     location ~ /\. {
-	    deny all;
+	deny all;
     }
 
     error_log /var/log/nginx/shopkeeper4_error.log;
