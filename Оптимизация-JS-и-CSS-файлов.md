@@ -23,14 +23,15 @@ npm run build:dev
 var Encore = require('@symfony/webpack-encore');
 
 Encore
-    .setOutputPath('bundles/app_build/')
-    .setPublicPath('/bundles/app_build/')
+    .setOutputPath('app_build/')
+    .setPublicPath('/app_build/')
     .setManifestKeyPrefix('app_build')
     .addEntry('app', './js/app.js')
     .addStyleEntry('app_styles', [
         './node_modules/bootstrap/dist/css/bootstrap.min.css',
         './node_modules/nouislider/distribute/nouislider.min.css',
         './css/icomoon/style.css',
+        './css/shopkeeper.css',
         './css/app.css'
     ])
     .cleanupOutputBeforeBuild()
@@ -40,18 +41,18 @@ Encore
 module.exports = Encore.getWebpackConfig();
 ~~~
 
-Используемые JavaScript библиотеки импортируются в файле ``/web/js/app.js``.
+Используемые JavaScript библиотеки импортируются в файле ``/public/js/app.js``.
 
-Таким образом все необходимые компоненты JS и CSS собираются в два файла: ``/web/bundles/app_build/app.js`` и ``/web/bundles/app_build/app_styles.css``.
+Таким образом все необходимые компоненты JS и CSS собираются в два файла: ``/public/app_build/app.js`` и ``/public/app_build/app_styles.css``.
 
 В шаблон страницы они вставляются с помощью такого кода:
 ~~~
 {% block stylesheets -%}
-    <link href="{{ asset('bundles/app_build/app_styles.css') }}" rel="stylesheet">
+    <link href="{{ asset('app_build/app_styles.css') }}" rel="stylesheet">
 {% endblock %}
 
 {% block javascripts %}
-    <script src="{{ asset('bundles/app_build/app.js') }}"></script>
+    <script src="{{ asset('app_build/app.js') }}"></script>
 {% endblock %}
 ~~~
 
