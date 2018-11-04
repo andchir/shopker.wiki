@@ -1,11 +1,11 @@
 Для оптимизации JS и CSS файлов используется [Symfony Webpack Encore](http://symfony.com/doc/3.4/frontend.html).
 Для работы нужно установить [Node.js](https://nodejs.org/en/download/) и [NPM](https://www.npmjs.com/get-npm).
 
-Для установки необходимых компонентов в терминале перейти в папку ``web`` и вызвать:
+Для установки необходимых компонентов в терминале перейти в папку ``public`` и вызвать:
 ~~~
 npm install
 ~~~
-В папку ``/web/node_modules/`` будут загружены все пакеты из списка файла ``/web/package.json``.
+В папку ``/public/node_modules/`` будут загружены все пакеты из списка файла ``/public/package.json``.
 
 Для сборки JS и CSS файлов нужно вызвать команду:
 ~~~
@@ -15,9 +15,9 @@ npm run build:prod
 ~~~
 npm run build:dev
 ~~~
-В этом случае файлы в папке ``/web/bundles/app_build/`` будут автоматически обновляться при изменении исходных файлов.
+В этом случае файлы в папке ``/public/app_build/`` будут автоматически обновляться при изменении исходных файлов.
 
-Для сборки используется конфигурационный файл ``/web/webpack.config.js``.
+Для сборки используется конфигурационный файл ``/public/webpack.config.js``.
 Содержание по умолчанию:
 ~~~
 var Encore = require('@symfony/webpack-encore');
