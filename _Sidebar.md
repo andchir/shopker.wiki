@@ -14,5 +14,6 @@
     - [Изменение размеров изображений](https://github.com/andchir/shopkeeper4/wiki/Изменение-размеров-изображений)
     - [Разработчикам](https://github.com/andchir/shopkeeper4/wiki/Разработчикам)
 * [English](https://github.com/andchir/shopkeeper4/wiki/English)
+    - [Specification](https://github.com/andchir/shopkeeper4/wiki/Specification)
     - [Bash script for installation](https://github.com/andchir/shopkeeper4/wiki/Bash-script-for-installation)
-    - [Nginx configuration](https://github.com/andchir/shopkeeper4/wiki/Nginx-configuration)
+    - [Web server setup](https://github.com/andchir/shopkeeper4/wiki/Web-server-setup)
