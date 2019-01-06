@@ -43,3 +43,24 @@ server {
     access_log /var/log/nginx/shopkeeper4_access.log;
 }
 ~~~
+
+An example of the contents of the .htaccess file for the Apache server:
+~~~
+<IfModule mod_rewrite.c>
+    Options -MultiViews
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^(.*)$ index.php [QSA,L]
+</IfModule>
+
+<IfModule !mod_rewrite.c>
+    <IfModule mod_alias.c>
+        RedirectMatch 302 ^/$ /index.php/
+    </IfModule>
+</IfModule>
+~~~
+
+Additional
+------------------------
+- [Configuring a Web Server for Symfony](https://symfony.com/doc/current/setup/web_server_configuration.html)
+
