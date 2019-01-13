@@ -9,7 +9,7 @@ npm install
 
 Для сборки JS и CSS файлов нужно вызвать команду:
 ~~~
-npm run build:prod
+npm run build
 ~~~
 В режиме разработки можно использовать команду:
 ~~~
@@ -36,7 +36,8 @@ Encore
     ])
     .cleanupOutputBeforeBuild()
     .autoProvidejQuery()
-    .enableSourceMaps(!Encore.isProduction());
+    .enableSourceMaps(!Encore.isProduction())
+    .disableSingleRuntimeChunk();
 
 module.exports = Encore.getWebpackConfig();
 ~~~
