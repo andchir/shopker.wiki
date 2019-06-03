@@ -14,6 +14,7 @@
     - [Мульти-валютность](https://github.com/andchir/shopkeeper4/wiki/Мульти-валютность)
     - [Мульти-язычность](https://github.com/andchir/shopkeeper4/wiki/Мульти-язычность)
     - [Изменение размеров изображений](https://github.com/andchir/shopkeeper4/wiki/Изменение-размеров-изображений)
+    - [Настройка оплаты через Robokassa](https://github.com/andchir/shopkeeper4/wiki/Настройка-оплаты-через-Robokassa)
     - [Разработчикам](https://github.com/andchir/shopkeeper4/wiki/Разработчикам)
 * [English](https://github.com/andchir/shopkeeper4/wiki/English)
     - [Specification](https://github.com/andchir/shopkeeper4/wiki/Specification)
