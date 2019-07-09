@@ -19,6 +19,7 @@ Features
 - Registration, authorization, password recovery for buyers
 - Personal account of the buyer
 - Online payment orders (PayPal, Yandeks.Kassa). Omnipay - a single API for payment systems
+- Ability to upload files for download by visitors, display the number of downloads
 - Simple form creation (YAML file)
 - Friendly URLs for search engines
 - Ready demo site
