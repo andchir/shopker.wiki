@@ -26,3 +26,12 @@ with:
 server: 'mongodb://%mongodb_server%:%mongodb_port%'
 ~~~
 
+5. Open the website address in the browser. Fill in the fields on the install page and click the "Install" button.
+
+6. If all data is entered correctly, then everything necessary will be added to the database, as well as store test data.
+
+For installation on a dedicated server or VDS, for convenience, you can use the [Bash script for installation](https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки). It will download the archive of the application, unpack it and set the necessary permissions on the files and folders.
+
+Additional materials
+------------------------
+- [Web server settings for symfony](https://symfony.com/doc/current/setup/web_server_configuration.html)
