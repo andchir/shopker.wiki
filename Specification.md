@@ -16,6 +16,7 @@ Features
 - Full-text search
 - Shopping cart with saving in the database
 - Order management, status change with sending a letter, order print
+- Order statistics
 - Registration, authorization, password recovery for buyers
 - Personal account of the buyer
 - Online payment orders (PayPal, Yandeks.Kassa). Omnipay - a single API for payment systems
