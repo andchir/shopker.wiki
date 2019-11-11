@@ -16,6 +16,7 @@
     - [Изменение размеров изображений](https://github.com/andchir/shopkeeper4/wiki/Изменение-размеров-изображений)
     - [Настройка оплаты через Robokassa](https://github.com/andchir/shopkeeper4/wiki/Настройка-оплаты-через-Robokassa)
     - [Разработчикам](https://github.com/andchir/shopkeeper4/wiki/Разработчикам)
+    - [Импорт-Экспорт дополнение](https://github.com/andchir/shopkeeper4/wiki/Импорт-Экспорт-дополнение)
 * [English](https://github.com/andchir/shopkeeper4/wiki/English)
     - [Specification](https://github.com/andchir/shopkeeper4/wiki/Specification)
     - [Installation](https://github.com/andchir/shopkeeper4/wiki/Installation)
