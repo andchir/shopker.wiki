@@ -135,7 +135,23 @@ ufw status
 
 ### Установка Nginx
 
+~~~
+apt install nginx
+~~~
 
+Разрешить трафик:
+~~~
+ufw allow 'Nginx HTTP'
+~~~
+~~~
+ufw allow 'Nginx HTTPS'
+~~~
+Проверить статус:
+~~~
+ufw status
+~~~
+
+### Установка PHP 7.3
 
 
 
