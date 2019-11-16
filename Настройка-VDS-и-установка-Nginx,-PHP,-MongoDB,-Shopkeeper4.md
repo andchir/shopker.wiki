@@ -102,4 +102,40 @@ PermitRootLogin no
 /etc/init.d/ssh restart
 ~~~
 
+### Установка файрвола
+
+~~~
+apt install ufw
+~~~
+Проверим состояние:
+~~~
+ufw app list
+~~~
+Вы должны увидеть что-то вроде:
+~~~
+Available applications:
+  Nginx Full
+  Nginx HTTP
+  Nginx HTTPS
+  OpenSSH
+~~~
+Разрешить SSH соединения:
+~~~
+ufw allow OpenSSH
+~~~
+
+Включить файрвол:
+~~~
+ufw enable
+~~~
+Проверить статус:
+~~~
+ufw status
+~~~
+
+### Установка Nginx
+
+
+
+
 
