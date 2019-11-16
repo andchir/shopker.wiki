@@ -5,7 +5,7 @@ Bash скрипт для установки приложения на серве
 #!/bin/bash
 
 DIR="$(pwd)"
-DOWNLOAD_PATH="http://modx-shopkeeper.ru/assets/files/shk4/"
+DOWNLOAD_PATH="https://modx-shopkeeper.ru/assets/files/shk4/"
 DOWNLOAD_FILENAME="shk4-latest.zip"
 OWNER_USER="www-data"
 OWNER_GROUP="www-data"
