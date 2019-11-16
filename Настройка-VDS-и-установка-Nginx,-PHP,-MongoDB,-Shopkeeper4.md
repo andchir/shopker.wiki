@@ -47,16 +47,59 @@ echo "username $(hostname)=(root) PASSWD: $(which su)" >> /etc/sudoers
 exit
 ~~~
 
-На своем компьютере генерируем ключи, если их нет:
+На своем компьютере генерируем ключи, если их нет:  
 **Linux:**
 ~~~
 ssh-keygen -t rsa
 ~~~
 **~/.ssh/id_rsa.pub** - публичный ключ
 
-На Windows можно использовать **PuTTYgen**, которое устанавливается вместе с **PuTTY** ([https://www.putty.org/](https://www.putty.org/)).
+На **Windows** можно использовать **PuTTYgen**, которое устанавливается вместе с **PuTTY** ([https://www.putty.org/](https://www.putty.org/)).
 Выберите тип ключа **SSH2-RSA** и нажмите **Generate**.
 После генерации ввести секретную фразу и сохранить файлы приватного и публичного ключей.
 
+~~~
+ssh username@111.222.333.444
+~~~
+
+Добавляем свой публичный ssh-ключ:
+
+~~~
+mkdir .ssh
+~~~
+~~~
+echo "ssh-rsa AAAAB3NzaC1yc2EAAAAD....." > ~/.ssh/authorized_key
+~~~
+
+Теперь, если выйти и снова войти под пользователем username, то запроса пароля не будет. Запрос на ввод пароля будет только после ввода команды **su** - стать супер-пользователем.
+
+Cтать супер-пользователем, используя свой пароль:
+~~~
+sudo su -
+~~~
+"-" - установить переменные окружения именно пользователя root.
+
+Теперь можно отключить вход по паролю и вход под пользователем root:
+~~~
+nano /etc/ssh/sshd_config
+~~~
+Раскомментировать строчки:
+~~~
+PubkeyAuthentication yes
+AuthorizedKeysFile .ssh/authorized_keys
+PasswordAuthentication no
+~~~
+Обратите внимание, что в строке "PasswordAuthentication" нужно поставить "no" (по умолчанию - yes).
+
+В строке "PermitRootLogin" меняем значение на "no":
+~~~
+PermitRootLogin no
+~~~
+Нажимаем клавиши **"Ctrl+X"** и затем клавишу **"y"** (подтвердить изменения).
+
+Перезапустим sshd:
+~~~
+/etc/init.d/ssh restart
+~~~
 
 
