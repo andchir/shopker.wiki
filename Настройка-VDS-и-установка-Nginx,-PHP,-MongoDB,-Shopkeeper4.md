@@ -265,8 +265,10 @@ nano shk4-install.sh
 ~~~
 Вставить код отсюда [https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки](https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки)
 
-Установить права на исполнение: ``chmod +x shk4-install.sh``.
-
+Установить права на исполнение:
+~~~
+chmod +x shk4-install.sh
+~~~
 Запустить скрипт:
 ~~~
 ./shk4-install.sh.
