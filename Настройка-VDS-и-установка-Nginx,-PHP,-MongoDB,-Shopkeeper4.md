@@ -40,6 +40,7 @@ adduser username
 ~~~
 echo "username $(hostname)=(root) PASSWD: $(which su)" >> /etc/sudoers
 ~~~
+Заменить "username" на ваше имя.
 
 Теперь, если мы выйдем и войдем под пользователем **username**, то мы не сможем выполнить ни одной команды с правами супер-пользователя (sudo), кроме **su**.
 
