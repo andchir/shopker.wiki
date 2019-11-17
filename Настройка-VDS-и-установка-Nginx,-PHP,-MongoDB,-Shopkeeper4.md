@@ -153,5 +153,98 @@ ufw status
 
 ### Установка PHP 7.3
 
+~~~
+add-apt-repository ppa:ondrej/php
+apt update
+apt install php-pear php7.3 php7.3-common php7.3-cli php7.3-curl php7.3-dev php7.3-gd php7.3-mbstring php7.3-zip php7.3-xml php7.3-fpm php7.3-imagick php7.3-recode php7.3-tidy php7.3-xmlrpc php7.3-intl php7.3-mongodb
+~~~
+~~~
+pecl install mongodb
+~~~
 
+~~~
+nano /etc/php/7.3/fpm/php.ini
+~~~
+Найти строку, убрать ";" и установить значение "0".
+~~~
+cgi.fix_pathinfo=0
+~~~
+~~~
+memory_limit = 256M
+upload_max_filesize = 200M
+post_max_size = 200M
+~~~
+
+Перезапуск PHP-fpm:
+~~~
+/etc/init.d/php7.3-fpm restart
+~~~
+
+### Установка MongoDB 4.2
+
+Источник:
+[https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/](https://docs.mongodb.com/manual/tutorial/install-mongodb-on-ubuntu/)
+
+~~~
+wget -qO - https://www.mongodb.org/static/pgp/server-4.2.asc | sudo apt-key add -
+~~~
+~~~
+echo "deb [ arch=amd64 ] https://repo.mongodb.org/apt/ubuntu bionic/mongodb-org/4.2 multiverse" | sudo tee /etc/apt/sources.list.d/mongodb-org-4.2.list
+~~~
+~~~
+apt update
+apt install -y mongodb-org
+~~~
+
+~~~
+nano /etc/mongod.conf
+~~~
+Установить значения для параметров в файле (порядок параметров оставить исходным):
+~~~
+engine: wiredTiger
+bindIp: 0.0.0.0
+security:
+  authorization: "enabled"
+~~~
+~~~
+service mongod start
+service mongod status
+~~~
+**Создание пользователей БД:**
+~~~
+mongo
+use admin
+~~~
+Создаем пользователя root:
+~~~
+db.createUser(
+    {
+        user: "root",
+        pwd: "PASSWORD",
+        roles: [{role:"root", db:"admin"}]
+    }
+)
+~~~
+Вместо "PASSWORD" введите свой пароль.
+Авторизуемся под пользователем root:
+~~~
+db.auth('root', 'PASSWORD')
+~~~
+Создаем пользователя для приложения Shopkeeper4:
+~~~
+db.createUser(
+    {
+        user: "shopkeeper4user",
+        pwd: "PASSWORD",
+        roles: [{role: "readWrite", db: "shk4-db"}]
+    }
+)
+~~~
+Готово. Для выхода из mongo shell нажать клавиши "Ctrl+c".
+
+### Установка Shopkeeper4
+
+~~~
+mkdir /var/www/shopkeeper4 && cd /var/www/shopkeeper4
+~~~
 
