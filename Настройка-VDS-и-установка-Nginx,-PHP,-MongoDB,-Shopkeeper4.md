@@ -213,6 +213,8 @@ security:
 ~~~
 ~~~
 service mongod start
+~~~
+~~~
 service mongod status
 ~~~
 **Создание пользователей БД**
