@@ -244,7 +244,31 @@ db.createUser(
 
 ### Установка Shopkeeper4
 
+Создать конфигурацию для Nginx:
+~~~
+nano /etc/nginx/sites-available/shopkeeper4.conf
+~~~
+Использовать пример конфигурации отсюда [https://github.com/andchir/shopkeeper4/wiki/Настройка-веб-сервера](https://github.com/andchir/shopkeeper4/wiki/Настройка-веб-сервера)
+~~~
+ln -s /etc/nginx/sites-available/shopkeeper4.conf /etc/nginx/sites-enabled/shopkeeper4.conf
+~~~
+~~~
+/etc/init.d/nginx restart
+~~~
+
 ~~~
 mkdir /var/www/shopkeeper4 && cd /var/www/shopkeeper4
 ~~~
+Создать файл "shk4-install.sh":
+~~~
+nano shk4-install.sh
+~~~
+Вставить код отсюда [https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки](https://github.com/andchir/shopkeeper4/wiki/Bash-скрипт-для-установки)
 
+Установить права на исполнение: ``chmod +x shk4-install.sh``.
+
+Запустить скрипт:
+~~~
+./shk4-install.sh.
+~~~
+Далее вам будет предложено открыть сайт в браузере и продолжить установку. Нужно указать пользователя, пароль, имя базы данных (она будет создана автоматически). Указать адрес эл.почты и пароль администратора.
