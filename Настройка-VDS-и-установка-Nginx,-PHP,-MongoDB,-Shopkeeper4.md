@@ -176,8 +176,8 @@ cgi.fix_pathinfo=0
 ~~~
 ~~~
 memory_limit = 256M
-upload_max_filesize = 200M
-post_max_size = 200M
+upload_max_filesize = 100M
+post_max_size = 100M
 ~~~
 
 Перезапуск PHP-fpm:
