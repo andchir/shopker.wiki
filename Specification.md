@@ -16,6 +16,7 @@ Features
 - Full-text search
 - Shopping cart with saving in the database
 - Order management, status change with sending a letter, order print
+- Reviews and ratings
 - Order statistics
 - Registration, authorization, password recovery for buyers
 - Personal account of the buyer
